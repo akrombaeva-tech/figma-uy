@@ -1,0 +1,148 @@
+*{
+    padding: 0;
+    margin: 0;
+ box-sizing: border-box;
+}
+
+li {
+    list-style-type: none;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.container{
+    width: 1440px;
+    margin: 0 auto;
+    padding: 23px 145px;
+}
+
+.nav__wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav__lists{
+    display: flex;
+        align-items: center;
+        gap: 43px;
+        color: white;
+}
+.background{
+    background-image: url(./images/victor-garcia-1263465-unsplash\ \(1\).png) ;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.hero__title{
+    font-size: 58px;
+    font-weight: 400;
+    padding-top: 166px;
+    padding-bottom: 29px;
+    color: white;
+}
+.hero__name{
+    color: rgba(183, 134, 1, 1);
+    font-size: 68px ;
+    padding-bottom: 26px;
+}
+
+.hero__desc{
+    color: white;
+    font-size: 24px;
+    padding-bottom: 46px;
+}
+
+.hero__btn{
+    padding: 16px 63px;
+    background-color: rgba(0, 0, 0, 0);
+    color: white;
+    border-radius: 35px;
+    border: 1px solid white;
+    margin-bottom: 225px;
+    cursor: col-resize;
+}
+.main__title{
+    margin-bottom: 30px;
+    color: grey;
+}
+.main__wrapper{
+    gap: 42px;
+}
+.div{
+    background-color: black;
+    color: white;
+    margin-top: 50px;
+}
+.div__name{
+    margin-bottom: 60px;
+}
+.div__wrapper{
+    display: inline-block;
+    margin-left: 70px;
+    text-align: center;
+    justify-content: center;
+
+}
+.id__name{
+    margin-top: 40px;
+    margin-bottom: 30px;
+    color: black;
+}
+.id{
+    color: white;
+}
+.id__wrapper{
+    background-color: black;
+    width: 250px;
+   padding-bottom: 50px;
+   display: inline-block;
+   margin-left: 20px;
+}
+.id__title{
+    padding: 10px;
+}
+.id__info{
+    padding: 10px;
+}
+.footer{
+    background-image: url(./images/oboi\ na\ ekran.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.footer__name{
+    font-size: 60px;
+    padding-top: 177px;
+    padding-bottom: 30px;
+}
+.footer__info{
+    color: black;
+    font-weight: 900;
+    padding-bottom: 30px;
+}
+.class{
+    background-color: black;
+}
+.class__info{
+    color: white;
+    padding-top: 15px;
+}
+.class__name{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.class__price{
+    color: white;
+}
+.class__data{
+    display: flex;
+    text-align: center;
+    color: white;
+    justify-content: center;
+    padding-top: 20px;
+}
